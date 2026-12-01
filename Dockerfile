@@ -1,4 +1,4 @@
-FROM node:22-slim AS builder
+FROM node:25-slim AS builder
 
 WORKDIR /app
 
@@ -32,7 +32,7 @@ RUN pnpm run build
 RUN pnpm prune --prod --ignore-scripts
 
 
-FROM node:22-slim
+FROM node:25-slim
 
 WORKDIR /app
 
